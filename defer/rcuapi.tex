@@ -723,12 +723,21 @@ srcu_read_unlock(&ssb, idx);
 \end{listing}
 }\QuickQuizEnd
 
+\begin{figure}
+\centering
+\resizebox{3in}{!}{\includegraphics{cartoons/r-2014-RCU-callbacks}}
+\caption{Be Cautious with \tco{call_srcu()}!}
+\label{fig:defer:Be Cautious with call-srcu()!}
+\end{figure}
+
 Similar to normal RCU, self-deadlock can be avoided using the
 asynchronous \apik{call_srcu()} function.
 However, special care must be taken when using \co{call_srcu()} because
 a single task could register SRCU callbacks very quickly.
 Given that SRCU readers can block for an arbitrarily long
-time, this could consume an arbitrarily large quantity of memory.
+time, this could consume an arbitrarily large quantity of memory,
+as fancifully depicted in
+\cref{fig:defer:Be Cautious with call-srcu()!}.
 In contrast, given the synchronous \co{synchronize_srcu()}
 interface, a given task must finish waiting for a given grace period
 before it can start waiting for the next one.
