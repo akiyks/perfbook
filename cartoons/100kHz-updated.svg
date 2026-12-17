@@ -1,0 +1,211 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Converted from cartoons/100kHz.eps (hand-drawn raster in EPS)
+     to a clean vector cartoon in the style of the perfbook r-*.svg cartoons:
+     flat fills, black outlines, Inkscape-style paths. -->
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="580" height="427.6" viewBox="0 0 969 714"
+     version="1.1" id="svg100kHz">
+  <title>Tux running at 100 kHz</title>
+  <desc>A penguin wearing a red headband sprints around a track, past a sign reading 1 kHz, 10 kHz, 100 kHz.</desc>
+  <defs>
+    <style>
+      .main   { stroke:#000000; stroke-width:5; stroke-linecap:round; stroke-linejoin:round; }
+      .detail { stroke:#000000; stroke-width:3; stroke-linecap:round; stroke-linejoin:round; fill:none; }
+      .fine   { stroke:#000000; stroke-width:2; stroke-linecap:round; stroke-linejoin:round; fill:none; }
+      .shade  { stroke:#4d4d4d; stroke-width:5; stroke-linecap:round; fill:none; }
+      .signtext { font-family:'Steel City Comic','DejaVu Sans',sans-serif; fill:#000000; text-anchor:middle; }
+    </style>
+  </defs>
+
+  <!-- sweat drops -->
+  <g id="sweat" class="main" fill="#ffffff" stroke-width="3" transform="translate(60,18) scale(0.82)">
+    <path d="M 402,38 C 414,52 416,62 408,68 C 398,72 390,62 394,50 C 396,44 399,40 402,38 Z"/>
+    <path d="M 335,72 C 345,82 346,90 340,94 C 332,96 327,88 330,80 Z"/>
+    <path d="M 252,118 C 268,124 276,134 270,142 C 258,144 246,132 252,118 Z"/>
+    <path d="M 348,112 C 356,120 356,128 350,130 C 343,130 341,120 348,112 Z"/>
+    <path d="M 424,142 C 432,150 432,158 426,160 C 419,159 418,149 424,142 Z"/>
+    <path d="M 188,198 C 196,204 197,211 192,214 C 186,214 184,205 188,198 Z"/>
+    <path d="M 186,238 C 194,243 195,250 190,252 C 184,252 182,244 186,238 Z"/>
+    <path d="M 565,72 C 572,78 572,84 567,86 C 562,85 561,78 565,72 Z"/>
+  </g>
+
+  <!-- display the penguin is looking at, in 3D perspective -->
+  <g id="display">
+    <path class="main" fill="#cccccc" d="M 124,340 L 140,340 L 146,652 L 128,652 Z"/>
+    <!-- side face -->
+    <path class="main" fill="#999999" d="M 148,274 L 182,298 L 184,382 L 156,392 Z"/>
+    <!-- top face -->
+    <path class="main" fill="#e6e6e6" d="M 110,254 L 134,246 L 182,298 L 148,274 Z"/>
+    <!-- front face / screen -->
+    <path class="main" fill="#ebf8f9" d="M 110,254 L 148,274 L 156,392 L 114,374 Z"/>
+    <path class="detail" d="M 120,276 L 142,288 L 147,372 L 123,360 Z"/>
+    <path class="fine" d="M 126,302 L 142,344"/>
+    <path class="fine" d="M 104,520 C 92,575 104,630 140,662"/>
+  </g>
+
+  <!-- treadmill: a pair of cylinders with a belt around them,
+       in the same perspective as the display (depth axis up-right) -->
+  <g id="treadmill">
+    <!-- frame legs, front and back -->
+    <path class="main" fill="#999999" d="M 168,648 L 196,648 L 202,688 L 174,688 Z"/>
+    <path class="main" fill="#808080" d="M 214,618 L 242,618 L 248,656 L 220,656 Z"/>
+    <path class="main" fill="#999999" d="M 736,648 L 764,648 L 770,688 L 742,688 Z"/>
+    <path class="main" fill="#808080" d="M 782,618 L 810,618 L 816,656 L 788,656 Z"/>
+    <!-- back ends of the cylinders -->
+    <ellipse class="main" fill="#cccccc" cx="252" cy="575" rx="82" ry="62"/>
+    <ellipse class="main" fill="#cccccc" cx="812" cy="575" rx="82" ry="62"/>
+    <!-- belt top running surface, front edge low-left, back edge up-right -->
+    <path class="main" fill="#cccccc" d="M 126,596 C 112,556 160,532 252,526 L 812,526 C 884,532 914,556 900,588 C 730,612 300,616 126,596 Z"/>
+    <!-- side rails, back and front -->
+    <path class="detail" d="M 196,540 C 380,528 700,528 872,544"/>
+    <path class="detail" stroke="#ffffff" stroke-width="5" d="M 156,584 C 340,600 700,600 866,582"/>
+    <!-- belt centre stripe, moving, in perspective -->
+    <path d="M 268,566 L 796,560" stroke="#ffffff" stroke-width="6" stroke-dasharray="34 22" stroke-linecap="round" opacity="0.85"/>
+    <!-- belt front face -->
+    <path class="main" fill="#999999" d="M 126,596 C 300,616 730,612 900,588 C 908,624 880,656 800,672 C 620,694 300,694 176,672 C 116,658 104,624 126,596 Z"/>
+    <!-- cylinder bodies, front ends offset down-left from back ends -->
+    <g id="cylinder-left">
+      <path class="main" fill="#e6e6e6" d="M 206,544 L 252,514 L 252,636 L 206,666 Z"/>
+      <ellipse class="main" fill="#ffffff" cx="206" cy="605" rx="82" ry="62"/>
+      <ellipse class="detail" fill="#e6e6e6" cx="206" cy="605" rx="54" ry="40"/>
+      <ellipse class="detail" fill="#cccccc" cx="206" cy="605" rx="27" ry="19"/>
+      <circle cx="206" cy="605" r="8" fill="#000000"/>
+      <path class="detail" d="M 158,574 C 178,556 210,548 240,558"/>
+      <path class="detail" d="M 254,632 C 234,652 204,660 176,652"/>
+    </g>
+    <g id="cylinder-right">
+      <path class="main" fill="#e6e6e6" d="M 766,544 L 812,514 L 812,636 L 766,666 Z"/>
+      <ellipse class="main" fill="#ffffff" cx="766" cy="605" rx="82" ry="62"/>
+      <ellipse class="detail" fill="#e6e6e6" cx="766" cy="605" rx="54" ry="40"/>
+      <ellipse class="detail" fill="#cccccc" cx="766" cy="605" rx="27" ry="19"/>
+      <circle cx="766" cy="605" r="8" fill="#000000"/>
+      <path class="detail" d="M 718,574 C 738,556 770,548 800,558"/>
+      <path class="detail" d="M 814,632 C 794,652 764,660 736,652"/>
+    </g>
+  </g>
+
+  <!-- 1/10/100 kHz sign, in the same perspective as the display:
+       front face slanted, side and top faces offset up-right -->
+  <g id="sign">
+    <path class="main" fill="#cccccc" d="M 826,596 L 850,596 L 850,644 L 826,644 Z"/>
+    <!-- side face -->
+    <path class="main" fill="#999999" d="M 892,402 L 922,382 L 922,580 L 892,600 Z"/>
+    <!-- top face -->
+    <path class="main" fill="#e6e6e6" d="M 784,410 L 814,390 L 922,382 L 892,402 Z"/>
+    <!-- front face, slanted to match the display -->
+    <path class="main" fill="#ffffff" d="M 784,410 L 892,402 L 892,600 L 784,608 Z"/>
+    <g transform="translate(838,504) skewY(-4) translate(-838,-504)">
+      <rect fill="#fff2a2" x="792" y="476" width="92" height="38"/>
+      <path class="detail" d="M 792,446 L 884,446 M 792,480 L 884,480 M 792,518 L 884,518"/>
+      <text class="signtext" x="838" y="438" font-size="27">1 kHz</text>
+      <text class="signtext" x="838" y="472" font-size="25">10 kHz</text>
+      <text class="signtext" x="838" y="508" font-size="25" font-weight="bold">100 kHz</text>
+    </g>
+  </g>
+
+  <!-- speed blur: ghost wing positions and the sweep connecting them -->
+  <g id="wing-speed-blur">
+    <path fill="#4d4d4d" opacity="0.26" d="M 430,250 C 520,180 600,128 660,112 C 668,150 630,190 580,210 C 632,188 686,186 714,200 C 706,240 664,268 614,276 C 658,270 698,282 714,300 C 688,336 640,350 596,346 C 540,330 470,296 430,250 Z"/>
+    <path fill="#4d4d4d" opacity="0.34" d="M 438,286 C 524,224 600,176 652,164 C 658,198 624,232 578,248 C 626,230 676,230 700,244 C 692,280 652,304 606,310 C 648,306 684,318 696,334 C 666,364 620,374 580,366 C 524,348 470,320 438,286 Z"/>
+    <path fill="#4d4d4d" opacity="0.22" d="M 452,330 C 540,300 624,282 690,282 C 700,318 664,356 606,368 C 646,376 672,392 678,408 C 606,428 510,420 452,392 C 432,372 434,348 452,330 Z"/>
+    <path d="M 470,214 C 560,156 630,124 676,116" stroke="#4d4d4d" stroke-width="4" fill="none" stroke-linecap="round" opacity="0.35"/>
+    <path d="M 486,392 C 570,404 646,412 700,410" stroke="#4d4d4d" stroke-width="4" fill="none" stroke-linecap="round" opacity="0.30"/>
+    <!-- ghost background-flipper positions -->
+    <path fill="#4d4d4d" opacity="0.30" d="M 330,318 L 232,382 L 280,380 L 236,428 L 300,406 L 320,436 L 358,372 C 352,346 342,330 330,318 Z"/>
+    <path fill="#4d4d4d" opacity="0.40" d="M 336,330 L 246,398 L 292,394 L 252,440 L 312,418 L 330,448 L 366,384 C 360,358 350,342 336,330 Z"/>
+  </g>
+
+  <!-- penguin -->
+  <g id="penguin">
+    <!-- rear foot, kicked back -->
+    <path class="main" fill="#ffcc00" d="M 636,436 C 664,392 722,372 754,394 C 784,414 782,462 752,486 C 742,456 726,440 710,452 C 706,482 682,494 670,470 C 660,450 646,450 636,436 Z"/>
+    <path class="detail" d="M 676,420 C 700,404 732,402 752,416"/>
+
+    <!-- front foot -->
+    <path class="main" fill="#ffcc00" d="M 348,458 C 402,444 478,466 522,490 C 486,512 396,504 356,482 C 338,472 334,464 348,458 Z"/>
+    <path class="detail" d="M 386,462 C 424,472 462,484 492,494"/>
+
+    <!-- far flipper -->
+    <path class="main" fill="#000000" d="M 338,330 L 258,402 L 302,398 L 262,442 L 318,424 L 334,452 L 368,386 C 362,360 352,342 338,330 Z"/>
+
+    <!-- belly -->
+    <path class="main" fill="#ffffff" d="M 318,306 C 352,382 410,448 492,478 C 578,500 662,466 688,404 C 698,368 672,340 614,330 L 430,300 C 378,286 330,286 318,306 Z"/>
+
+    <!-- black back, head and wing -->
+    <path class="main" fill="#000000" d="M 256,254
+      C 252,202 292,164 344,160
+      C 394,156 428,186 458,224
+      C 518,182 586,140 638,132
+      C 646,168 614,202 570,220
+      C 616,200 666,196 694,208
+      C 690,246 652,274 606,284
+      C 646,276 686,286 704,304
+      C 682,340 642,358 598,356
+      C 630,366 654,380 662,396
+      C 598,416 498,414 432,392
+      C 384,376 344,350 324,322
+      C 294,330 264,306 256,278 Z"/>
+    <!-- wing feather separations and shading -->
+    <path class="shade" d="M 448,258 C 520,208 584,168 630,148"/>
+    <path class="shade" d="M 458,294 C 542,258 622,232 684,222"/>
+    <path class="shade" d="M 466,330 C 548,316 630,308 692,310"/>
+    <path class="shade" d="M 484,364 C 550,372 612,384 650,394"/>
+    <path d="M 470,240 C 530,196 590,162 626,150 C 600,186 540,222 486,244 Z" fill="#4d4d4d" opacity="0.55"/>
+    <path d="M 486,332 C 556,320 626,314 680,314 C 646,340 566,348 500,344 Z" fill="#4d4d4d" opacity="0.45"/>
+    <path class="detail" stroke="#ffffff" stroke-width="2" d="M 298,182 C 328,168 364,168 392,186"/>
+    <path class="main" fill="#000000" d="M 340,334 L 254,404 L 300,400 L 258,446 L 318,426 L 336,454 L 372,388 C 366,360 354,344 340,334 Z"/>
+    <path class="detail" stroke="#ffffff" stroke-width="2" d="M 332,352 L 282,402 M 338,382 L 292,428"/>
+    <path d="M 486,252 C 548,206 604,172 632,158" stroke="#ffffff" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.65"/>
+    <path d="M 500,300 C 574,272 640,250 682,238" stroke="#ffffff" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.5"/>
+    <path d="M 512,344 C 580,334 642,328 686,324" stroke="#ffffff" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.45"/>
+    <!-- headband -->
+    <path class="main" fill="#c83737" stroke-width="4" d="M 248,242 C 310,228 378,216 424,204 L 420,224 C 356,240 294,250 254,256 Z"/>
+    <path class="main" fill="#c83737" stroke-width="4" d="M 420,204 L 450,190 L 434,226 Z"/>
+
+    <!-- beak and tongue, integrated: lower beak, tongue over it,
+         upper beak overlapping the tongue root -->
+    <path class="main" fill="#ffcc00" stroke-width="4" d="M 306,318 C 332,330 342,354 332,374 C 316,366 304,344 306,318 Z"/>
+    <path class="main" fill="#c83737" stroke-width="4" d="M 302,324 C 288,340 274,354 262,366 C 282,368 306,358 316,344 C 318,332 312,324 302,324 Z"/>
+    <path class="main" fill="#ffcc00" stroke-width="4" d="M 300,278 C 268,282 240,302 230,324 C 252,338 300,340 330,324 C 340,300 326,276 300,278 Z"/>
+    <path class="detail" d="M 246,322 C 272,330 304,330 326,322"/>
+    <circle cx="284" cy="304" r="4" fill="#000000"/>
+
+    <!-- eye -->
+    <path class="main" fill="#ffffff" stroke-width="4" d="M 288,240 C 304,250 310,274 302,298 C 290,292 282,264 288,240 Z"/>
+    <circle cx="297" cy="270" r="5" fill="#000000"/><path class="detail" d="M 284,252 L 308,246"/>
+  </g>
+
+  <!-- curved blurred lines quasi-connecting the wing tips -->
+  <g id="wing-tip-arcs" fill="none" stroke="#4d4d4d" stroke-linecap="round">
+    <path d="M 560,150 C 620,118 682,112 724,132" stroke-width="13" opacity="0.13"/>
+    <path d="M 560,150 C 620,118 682,112 724,132" stroke-width="5" opacity="0.38"/>
+    <path d="M 612,216 C 672,196 722,200 752,228" stroke-width="13" opacity="0.13"/>
+    <path d="M 612,216 C 672,196 722,200 752,228" stroke-width="5" opacity="0.38"/>
+    <path d="M 632,292 C 692,282 738,294 760,326" stroke-width="13" opacity="0.13"/>
+    <path d="M 632,292 C 692,282 738,294 760,326" stroke-width="5" opacity="0.38"/>
+    <path d="M 606,372 C 664,380 712,398 734,428" stroke-width="13" opacity="0.12"/>
+    <path d="M 606,372 C 664,380 712,398 734,428" stroke-width="5" opacity="0.34"/>
+    <!-- background flipper tip arcs -->
+    <path d="M 238,372 C 206,396 192,428 198,458" stroke-width="11" opacity="0.13"/>
+    <path d="M 238,372 C 206,396 192,428 198,458" stroke-width="5" opacity="0.36"/>
+    <path d="M 262,424 C 238,450 232,478 244,502" stroke-width="11" opacity="0.12"/>
+    <path d="M 262,424 C 238,450 232,478 244,502" stroke-width="5" opacity="0.32"/>
+  </g>
+
+  <!-- motion lines -->
+  <g id="motion" class="detail" stroke="#4d4d4d">
+    <path d="M 452,196 C 486,162 528,138 574,126"/>
+    <path d="M 700,352 C 730,338 758,338 782,352"/>
+    <path d="M 214,470 C 252,448 300,440 344,448"/>
+  </g>
+
+  <!-- artist signature: capital A with a downward triangle
+       extending from the horizontal bar (M.A.M), plus '06 -->
+  <g id="signature" class="detail" stroke-width="5" transform="translate(-78,-58) scale(1.14)">
+    <path d="M 554,634 L 588,590 L 622,634"/>
+    <path d="M 562,594 L 614,594"/>
+    <path d="M 556,616 L 624,616"/>
+    <path d="M 570,616 L 606,616 L 588,634 Z"/>
+    <text class="signtext" x="642" y="606" font-size="22" text-anchor="start">'06</text>
+  </g>
+</svg>

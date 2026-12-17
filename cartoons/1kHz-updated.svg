@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="530" height="476" viewBox="0 0 885 795">
+  <title>Tux jogging at 1 kHz</title>
+  <desc>Vector redraw of the perfbook 1kHz cartoon: Tux jogging upright
+  on a treadmill, watching a display, with a 1/10/100 kHz sign
+  indicating 1 kHz.</desc>
+  <style>
+    .main { stroke:#000000; stroke-width:5; stroke-linejoin:round; stroke-linecap:round; }
+    .detail { fill:none; stroke:#000000; stroke-width:3; stroke-linecap:round; }
+    .fine { fill:none; stroke:#4d4d4d; stroke-width:2; stroke-linecap:round; }
+    .signtext { font-family:"Steel City Comic","Comic Sans MS",sans-serif; fill:#000000; text-anchor:middle; }
+  </style>
+
+  <!-- display the penguin is watching, in perspective -->
+  <g id="display">
+    <path class="main" fill="#cccccc" d="M 186,410 L 204,410 L 210,700 L 190,700 Z"/>
+    <path class="main" fill="#999999" d="M 232,300 L 272,338 L 274,428 L 238,430 Z"/>
+    <path class="main" fill="#e6e6e6" d="M 178,268 L 206,250 L 272,338 L 232,300 Z"/>
+    <path class="main" fill="#ebf8f9" d="M 178,268 L 232,300 L 238,430 L 182,410 Z"/>
+    <path class="detail" d="M 190,292 L 222,312 L 226,408 L 193,392 Z"/>
+    <path class="fine" d="M 198,322 L 218,362"/>
+  </g>
+
+  <!-- treadmill: pair of cylinders with belt, same perspective as display -->
+  <g id="treadmill">
+    <path class="main" fill="#999999" d="M 232,722 L 258,722 L 262,756 L 236,756 Z"/>
+    <path class="main" fill="#999999" d="M 682,722 L 708,722 L 712,756 L 686,756 Z"/>
+    <ellipse class="main" fill="#cccccc" cx="303" cy="659" rx="58" ry="48"/>
+    <ellipse class="main" fill="#cccccc" cx="753" cy="659" rx="55" ry="46"/>
+    <!-- belt top running surface -->
+    <path class="main" fill="#cccccc" d="M 196,640 C 188,606 232,586 303,582 L 753,582 C 806,586 832,608 824,636 C 660,656 360,658 196,640 Z"/>
+    <path class="fine" d="M 300,596 L 330,634 M 380,594 L 410,636 M 460,594 L 490,636 M 540,594 L 570,634 M 620,594 L 650,632 M 700,594 L 728,630"/>
+    <path class="detail" d="M 248,596 C 420,586 640,586 788,600"/>
+    <!-- belt front face -->
+    <path class="main" fill="#ffffff" d="M 196,640 C 360,658 660,656 824,636 C 834,682 800,720 720,734 C 540,752 320,752 238,734 C 192,720 180,678 196,640 Z"/>
+    <g id="cylinder-left">
+      <path class="main" fill="#e6e6e6" d="M 265,638 L 303,612 L 303,706 L 265,732 Z"/>
+      <ellipse class="main" fill="#ffffff" cx="265" cy="685" rx="58" ry="48"/>
+      <ellipse class="detail" fill="#e6e6e6" cx="265" cy="685" rx="36" ry="29"/>
+      <ellipse class="detail" fill="#cccccc" cx="265" cy="685" rx="17" ry="13"/>
+      <circle cx="265" cy="685" r="6" fill="#000000"/>
+    </g>
+    <g id="cylinder-right">
+      <path class="main" fill="#e6e6e6" d="M 715,640 L 753,614 L 753,704 L 715,730 Z"/>
+      <ellipse class="main" fill="#ffffff" cx="715" cy="685" rx="55" ry="46"/>
+      <ellipse class="detail" fill="#e6e6e6" cx="715" cy="685" rx="34" ry="27"/>
+      <ellipse class="detail" fill="#cccccc" cx="715" cy="685" rx="16" ry="12"/>
+      <circle cx="715" cy="685" r="6" fill="#000000"/>
+    </g>
+  </g>
+
+  <!-- 1/10/100 kHz sign, same perspective, 1 kHz indicated -->
+  <g id="sign">
+    <path class="main" fill="#cccccc" d="M 646,612 L 672,612 L 672,650 L 646,650 Z"/>
+    <path class="main" fill="#999999" d="M 720,430 L 750,412 L 750,592 L 720,610 Z"/>
+    <path class="main" fill="#e6e6e6" d="M 600,438 L 630,420 L 750,412 L 720,430 Z"/>
+    <path class="main" fill="#ffffff" d="M 600,438 L 720,430 L 720,610 L 600,618 Z"/>
+    <g transform="translate(660,524) skewY(-4) translate(-660,-524)">
+      <rect fill="#fff2a2" x="608" y="452" width="104" height="42"/>
+      <path class="detail" d="M 608,498 L 712,498 M 608,544 L 712,544 M 608,590 L 712,590"/>
+      <path fill="#000000" d="M 614,462 L 632,473 L 614,484 Z"/>
+      <text class="signtext" x="672" y="484" font-size="29" font-weight="bold">1 kHz</text>
+      <text class="signtext" x="660" y="530" font-size="27">10 kHz</text>
+      <text class="signtext" x="660" y="576" font-size="27">100 kHz</text>
+    </g>
+  </g>
+
+  <!-- sweat drops -->
+  <g id="sweat" fill="#ebf8f9" stroke="#000000" stroke-width="3">
+    <path d="M 322,96 C 330,108 330,116 322,120 C 314,116 314,108 322,96 Z"/>
+    <path d="M 520,92 C 528,104 528,112 520,116 C 512,112 512,104 520,92 Z"/>
+    <path d="M 548,140 C 554,150 554,157 548,160 C 542,157 542,150 548,140 Z"/>
+    <path d="M 300,150 C 306,160 306,167 300,170 C 294,167 294,160 300,150 Z"/>
+  </g>
+
+  <!-- penguin, jogging upright -->
+  <g id="penguin">
+    <!-- body: black back and head -->
+    <path class="main" fill="#000000" d="M 352,196 C 338,140 372,96 428,90 C 478,85 512,120 518,172 C 524,224 548,262 566,306 C 590,366 592,446 566,506 C 540,556 470,580 412,562 C 362,546 340,494 344,424 C 347,360 360,262 352,196 Z"/>
+    <!-- white belly -->
+    <path class="main" fill="#ffffff" stroke-width="4" d="M 366,250 C 352,330 348,420 366,486 C 384,540 442,566 500,548 C 548,532 566,482 550,420 C 536,362 500,300 462,258 C 432,226 376,220 366,250 Z"/>
+    <!-- background arm, fist protruding at left -->
+    <path class="main" fill="#000000" d="M 386,330 C 348,334 316,350 304,374 C 296,398 314,418 342,418 C 370,418 392,396 396,368 C 398,346 396,328 386,330 Z"/>
+    <!-- raised front foot, in front of belly -->
+    <path class="main" fill="#ffcc00" d="M 304,460 C 286,478 294,502 326,524 C 364,550 414,562 448,554 C 426,524 386,492 348,470 C 328,459 312,454 304,460 Z"/>
+    <!-- foreground arm, bent at elbow, fist forward -->
+    <path class="main" fill="#000000" d="M 508,278 C 546,300 566,344 558,390 L 520,398 C 512,356 508,316 508,278 Z"/>
+    <path class="main" fill="#000000" d="M 558,390 C 556,420 532,438 500,436 L 458,428 C 438,424 432,400 448,388 C 464,376 492,380 516,388 Z"/>
+    <circle class="main" fill="#000000" cx="444" cy="406" r="29"/>
+    <!-- planted back foot -->
+    <path class="main" fill="#ffcc00" d="M 548,520 C 566,556 562,596 536,622 C 506,640 462,640 440,624 C 452,606 486,600 512,588 C 532,566 540,542 548,520 Z"/>
+    <path class="detail" d="M 470,618 C 492,612 514,604 530,592"/>
+    <!-- headband -->
+    <path class="main" fill="#c83737" stroke-width="4" d="M 340,148 C 392,134 458,136 500,154 L 496,176 C 452,160 392,158 344,170 Z"/>
+    <path class="main" fill="#c83737" stroke-width="4" d="M 496,154 L 532,146 L 516,168 L 534,176 L 498,180 Z"/>
+    <!-- beak and tongue, integrated -->
+    <path class="main" fill="#ffcc00" stroke-width="4" d="M 356,214 C 374,224 380,242 372,256 C 360,248 352,232 356,214 Z"/>
+    <path class="main" fill="#c83737" stroke-width="4" d="M 354,222 C 342,234 332,244 324,252 C 340,254 358,246 364,236 C 364,226 360,220 354,222 Z"/>
+    <path class="main" fill="#ffcc00" stroke-width="4" d="M 352,186 C 326,190 304,206 296,224 C 316,236 354,236 376,224 C 382,202 372,184 352,186 Z"/>
+    <circle cx="338" cy="208" r="4" fill="#000000"/>
+    <!-- eye -->
+    <ellipse class="main" fill="#ffffff" stroke-width="4" cx="368" cy="196" rx="13" ry="24"/>
+    <circle cx="363" cy="200" r="6" fill="#000000"/>
+  </g>
+
+  <!-- artist signature: capital A with downward triangle (M.A.M), '06 -->
+  <g id="signature" class="detail" stroke-width="5">
+    <path d="M 528,716 L 556,678 L 584,716"/>
+    <path d="M 535,682 L 578,682"/>
+    <path d="M 530,700 L 586,700"/>
+    <path d="M 542,700 L 571,700 L 556,716 Z"/>
+    <text class="signtext" x="590" y="694" font-size="24" text-anchor="start">'06</text>
+  </g>
+</svg>
