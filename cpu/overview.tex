@@ -280,8 +280,18 @@ undertake in order to increase performance, memory barriers almost always
 reduce performance, as depicted in
 \cref{fig:cpu:CPU Meets a Memory Barrier}.
 
+\begin{figure}
+\centering
+\resizebox{3in}{!}{\includegraphics{cartoons/r-2017-Memory-fences-pem}}
+\caption{Sizes of Memory Barriers}
+\ContributedBy{fig:cpu:Sizes of Memory Barriers}{Melissa Broussard, remixed by Paul E.~McKenney}
+\end{figure}
+
 As with atomic operations, CPU designers have been working hard to
 reduce \IXh{memory-barrier}{overhead}, and have made substantial progress.
+One avenue for such progress is providing faster memory barriers with
+weaker guarantees, as fancifully depicted by
+\cref{fig:cpu:Sizes of Memory Barriers}.
 
 \subsection{Functional Unit Failings}
 \label{sec:cpu:Functional Unit Failings}
