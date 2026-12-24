@@ -31,13 +31,13 @@
      fit-margin-bottom="5"
      inkscape:zoom="1"
      inkscape:cx="396"
-     inkscape:cy="223.5"
+     inkscape:cy="242.5"
      inkscape:window-width="1850"
      inkscape:window-height="1016"
      inkscape:window-x="0"
      inkscape:window-y="0"
      inkscape:window-maximized="1"
-     inkscape:current-layer="svg252" />
+     inkscape:current-layer="g7382-2-9-4" />
   <title
      id="title2">TM: the vision</title>
   <desc
@@ -53,64 +53,6 @@ jointed cream characters, editable speech text.</desc>
 .limb{fill:none;stroke:#000;stroke-width:17;stroke-linecap:round;stroke-linejoin:round}
 .limb-in{fill:none;stroke:#ffffd7;stroke-width:10;stroke-linecap:round;stroke-linejoin:round}
 </style>
-  <path
-     class="main"
-     fill="#ffffff"
-     d="M 285.59283,133.87122 208.77998,266.31758 352.9585,80.412229 Z"
-     id="path8" />
-  <rect
-     class="main"
-     fill="#ffffff"
-     x="100.59216"
-     y="10.88456"
-     width="430"
-     height="118"
-     rx="34"
-     id="rect10" />
-  <text
-     class="speech"
-     x="312.17896"
-     y="58.88456"
-     font-size="34px"
-     id="text12">Man, TM sure</text>
-  <text
-     class="speech"
-     x="312.17896"
-     y="100.88456"
-     font-size="34px"
-     id="text14">beats locking.</text>
-  <path
-     class="main"
-     fill="#ffffff"
-     d="m 471.81892,330.88456 230,46 -158,-46 z"
-     id="path16" />
-  <rect
-     class="main"
-     fill="#ffffff"
-     x="345.81891"
-     y="180.88457"
-     width="360"
-     height="154"
-     rx="34"
-     id="rect18" />
-  <text
-     class="speech"
-     x="525.81897"
-     y="228.88457"
-     font-size="32px"
-     id="text20">Yeah. Hated</text>
-  <text
-     class="speech"
-     x="525.81897"
-     y="268.88455"
-     font-size="32px"
-     id="text22">those dead-</text>
-  <text
-     class="speech"
-     x="525.81897"
-     y="308.88455"
-     font-size="32px"
-     id="text24">locks.</text>
   <path
      class="main"
      fill="#cccccc"
@@ -174,12 +116,12 @@ jointed cream characters, editable speech text.</desc>
       <path
          inkscape:connector-curvature="0"
          id="path21767-8-1-1-0-4-0-0-8-0-2-0-2-2"
-         d="m 314.24488,346.98761 c 4.56954,-0.74341 9.66729,-1.88208 14.23683,-2.6255 5.87302,3.23048 10.61632,17.83733 2.49091,18.57234 -3.07956,1.54771 -8.73034,3.58409 -11.80294,5.15212"
+         d="m 325.43546,344.02993 c -4.34013,1.61142 -9.33477,3.14018 -13.6749,4.75159 -3.50994,5.7104 -0.41677,20.75338 7.01072,17.37775 3.44211,-0.17597 9.36112,-1.19749 12.80722,-1.35236"
          style="fill:#ffffd7;fill-opacity:1;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
          sodipodi:nodetypes="cccc" />
       <g
          style="stroke-width:1.21045;stroke-miterlimit:4;stroke-dasharray:none"
-         transform="matrix(0.21483551,0.97642219,0.67002908,-0.13163121,-97.954546,93.469856)"
+         transform="matrix(0.29565678,0.95506108,-0.64756892,0.2166108,558.54698,-80.043926)"
          id="g21251-5-5-7-8-8-0-6-8-8-8-8-4-1">
         <circle
            style="fill:#fff2a2;fill-opacity:1;stroke:#000000;stroke-width:1.0041;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
@@ -711,26 +653,37 @@ jointed cream characters, editable speech text.</desc>
            d="m 355.45005,516.23121 -16.97764,47.97401 9.46768,3.31519 17.48101,-52.9926 z"
            id="path13263-9-0-2-4-7-2-3-5-4-2-6-9"
            inkscape:connector-curvature="0" />
-        <circle
-           style="fill:#fff2a2;fill-opacity:1;stroke:#000000;stroke-width:0.829526;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
-           id="path13222-9-1-9-7-37-9-6-5-3-7-5-6-1"
-           transform="matrix(1.184494,0.22410379,-0.22410379,1.184494,-16.903874,-157.59327)"
-           cx="410.15039"
-           cy="488.82834"
-           r="8.6466169" />
-        <circle
-           style="fill:#ffffd7;fill-opacity:1;stroke:#000000;stroke-width:1.25526;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
-           id="path13222-2-9-4-6-2-52-6-22-0-2-54-2-0-2"
-           transform="matrix(0.78276119,0.14809679,-0.14809679,0.78276119,110.71261,69.959433)"
-           cx="410.15039"
-           cy="488.82834"
-           r="8.6466169" />
         <path
            style="fill:#ffffd7;fill-opacity:1;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
            d="m 304.83584,558.87298 46.27845,7.44664 -9.12032,16.59306 -49.49942,-11.28315 z"
            id="path13265-4-2-2-5-0-7-3-2-4-5-8-5"
            inkscape:connector-curvature="0"
            sodipodi:nodetypes="ccccc" />
+        <path
+           inkscape:connector-curvature="0"
+           id="path21767-8-1-1-0-4-0-1-4-6"
+           d="m 369.25165,506.89716 c -4.49366,-1.11392 -8.98735,-2.2278 -13.48101,-3.34172 -6.11705,2.74036 -13.08848,17.57541 -5.05014,18.97114 2.94298,1.79391 5.93134,3.48287 8.86577,5.29648"
+           style="fill:#ffffd7;fill-opacity:1;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+           sodipodi:nodetypes="cccc" />
+        <g
+           style="stroke-width:1.21045;stroke-miterlimit:4;stroke-dasharray:none"
+           transform="matrix(-0.29381325,0.95562985,-0.65705002,-0.18587909,798.44227,288.34406)"
+           id="g21251-5-5-7-8-8-0-5-9-1">
+          <circle
+             style="fill:#fff2a2;fill-opacity:1;stroke:#000000;stroke-width:1.0041;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+             id="path13222-9-1-9-7-3-2-2-0-5-2-7-6-2-34-3-3"
+             transform="matrix(1.0448104,-0.6013483,0.6013483,1.0448104,-383.72842,247.16246)"
+             cx="410.15039"
+             cy="488.82834"
+             r="8.6466169" />
+          <circle
+             style="fill:#ffffd7;fill-opacity:1;stroke:#000000;stroke-width:1.51942;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+             id="path13222-2-9-4-6-2-5-9-8-6-3-2-4-9-2-6-4-2"
+             transform="matrix(0.69045266,-0.39739509,0.39739509,0.69045266,-138.69033,336.7311)"
+             cx="410.15039"
+             cy="488.82834"
+             r="8.6466169" />
+        </g>
       </g>
       <path
          inkscape:connector-curvature="0"
@@ -1214,5 +1167,63 @@ jointed cream characters, editable speech text.</desc>
          cy="-1.4360952"
          r="10.423562" />
     </g>
+  </g>
+  <g
+     id="g11050"
+     transform="translate(-1023.9999,341.33331)">
+    <path
+       inkscape:connector-curvature="0"
+       style="fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:3.2768;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:1.8;stroke-opacity:1"
+       d="m 1451.8613,-320.65294 c 31.9945,0 57.7423,17.21376 57.7423,38.57067 v 92.95644 c 0,21.3571 -25.7478,38.51387 -57.7423,38.51387 l -109.2462,2.17333 c -16.7443,44.21496 -9.9897,151.473456 -78.4953,151.2342183 46.3582,-1.599623 32.6822,-93.0522833 25.0775,-155.2608783 l -167.4052,1.85333 c -31.9945,0 -57.7423,-17.15677 -57.7423,-38.51387 v -92.95644 c 0,-21.35691 25.7478,-38.57067 57.7423,-38.57067 z"
+       id="rect5640-6-4-6-2-3"
+       sodipodi:nodetypes="cccccccccccc"
+       inkscape:export-filename="/home/bird/Pictures/art/Comics/CPU/2013-09-something-productive-to-do.png"
+       inkscape:export-xdpi="90"
+       inkscape:export-ydpi="90" />
+    <text
+       id="text6379-3-66-1-0"
+       y="-253.16785"
+       x="1289.1904"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:21.8453px;line-height:0%;font-family:'Steel City Comic';-inkscape-font-specification:'Steel City Comic';text-align:center;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1.82044"
+       xml:space="preserve"><tspan
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:54.6133px;line-height:1.25;font-family:'Steel City Comic';-inkscape-font-specification:'Steel City Comic';text-align:center;text-anchor:middle;stroke-width:1.82044"
+         y="-253.16785"
+         x="1289.1904"
+         sodipodi:role="line"
+         id="tspan46073">Man, TM sure</tspan><tspan
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:54.6133px;line-height:1.25;font-family:'Steel City Comic';-inkscape-font-specification:'Steel City Comic';text-align:center;text-anchor:middle;stroke-width:1.82044"
+         y="-184.90121"
+         x="1289.1904"
+         sodipodi:role="line"
+         id="tspan4002">beats locking!</tspan></text>
+  </g>
+  <g
+     id="g11050-4"
+     transform="translate(-512.00007,341.33331)">
+    <path
+       inkscape:connector-curvature="0"
+       style="fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:3.2768;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:1.8;stroke-opacity:1"
+       d="m 1451.8613,-320.65294 c 31.9945,0 57.7423,17.21376 57.7423,38.57067 v 92.95644 c 0,21.3571 -25.7478,38.51387 -57.7423,38.51387 l -221.6729,1.50666 c -5.2976,47.73496 -41.183,173.506793 -3.5419,174.114222 -56.6152,3.73371 -40.9645,-114.412284 -48.5692,-176.620882 l -56.2852,1 c -31.9945,0 -57.7423,-17.15677 -57.7423,-38.51387 v -92.95644 c 0,-21.35691 25.7478,-38.57067 57.7423,-38.57067 z"
+       id="rect5640-6-4-6-2-3-6"
+       sodipodi:nodetypes="cccccccccccc"
+       inkscape:export-filename="/home/bird/Pictures/art/Comics/CPU/2013-09-something-productive-to-do.png"
+       inkscape:export-xdpi="90"
+       inkscape:export-ydpi="90" />
+    <text
+       id="text6379-3-66-1-0-2"
+       y="-253.16785"
+       x="1289.1904"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:21.8453px;line-height:0%;font-family:'Steel City Comic';-inkscape-font-specification:'Steel City Comic';text-align:center;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1.82044"
+       xml:space="preserve"><tspan
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:54.6133px;line-height:1.25;font-family:'Steel City Comic';-inkscape-font-specification:'Steel City Comic';text-align:center;text-anchor:middle;stroke-width:1.82044"
+         y="-253.16785"
+         x="1289.1904"
+         sodipodi:role="line"
+         id="tspan4002-7">Yeah, hated</tspan><tspan
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:54.6133px;line-height:1.25;font-family:'Steel City Comic';-inkscape-font-specification:'Steel City Comic';text-align:center;text-anchor:middle;stroke-width:1.82044"
+         y="-184.90121"
+         x="1289.1904"
+         sodipodi:role="line"
+         id="tspan14247">those deadlocks!!!</tspan></text>
   </g>
 </svg>
