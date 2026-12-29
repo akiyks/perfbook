@@ -37,9 +37,9 @@
      inkscape:pageopacity="0.0"
      inkscape:pagecheckerboard="0"
      showgrid="false"
-     inkscape:zoom="1.5"
-     inkscape:cx="493.33333"
-     inkscape:cy="319"
+     inkscape:zoom="0.7"
+     inkscape:cx="492.85714"
+     inkscape:cy="202.14286"
      inkscape:window-width="1850"
      inkscape:window-height="1016"
      inkscape:window-x="0"
@@ -877,8 +877,8 @@ jointed cream characters, editable speech text.</desc>
   <path
      class="main"
      fill="#000000"
-     d="m 943.8317,314.19115 c -27.10342,39.53501 -35.96769,54.63985 -70.84612,65.9775 l 5.06334,-41.86691 c 30.6986,-11.74909 31.52149,-19.0426 48.20805,-38.5015 z"
+     d="m 943.8317,314.19115 c -27.10342,39.53501 -48.433,64.55936 -70.84612,65.9775 -11.47918,-25.19745 34.03797,-57.70708 53.27139,-80.36841 z"
      id="path100-3"
-     sodipodi:nodetypes="ccccc"
+     sodipodi:nodetypes="cccc"
      style="stroke:#969696;stroke-width:1.765;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
 </svg>
