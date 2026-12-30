@@ -1344,7 +1344,11 @@ conclusions:
 	breakpoints.
 	In contrast, conventional synchronization primitives, including
 	locking and RCU, maintain a clear separation between the
-	synchronization primitives and the data that they protect.
+	synchronization primitives and the data that they
+	protect.\footnote{
+		Languages such as Rust provide an \emph{association}
+		between the primitive and the data that it protects,
+		but maintain the semantic \emph{separation}.}
 \item	One of the stated goals of many workers in the TM area is to
 	ease parallelization of large sequential programs.
 	As such, individual transactions are commonly expected to
