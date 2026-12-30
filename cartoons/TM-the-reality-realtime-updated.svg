@@ -37,9 +37,9 @@
      inkscape:pageopacity="0.0"
      inkscape:pagecheckerboard="0"
      showgrid="false"
-     inkscape:zoom="0.7"
-     inkscape:cx="492.85714"
-     inkscape:cy="202.14286"
+     inkscape:zoom="0.9"
+     inkscape:cx="271.11111"
+     inkscape:cy="201.66667"
      inkscape:window-width="1850"
      inkscape:window-height="1016"
      inkscape:window-x="0"
@@ -611,7 +611,12 @@ jointed cream characters, editable speech text.</desc>
          y="-184.90121"
          x="1384.7637"
          sodipodi:role="line"
-         id="tspan56741">will fall!</tspan></text>
+         id="tspan56741">will fall!!!</tspan></text>
+    <path
+       style="fill:none;stroke:#000000;stroke-width:3.41333;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       d="m 1517.8452,-278.74491 17.1867,-12.47238"
+       id="path56985"
+       sodipodi:nodetypes="cc" />
   </g>
   <g
      id="g1049"
