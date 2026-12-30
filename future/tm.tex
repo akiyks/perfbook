@@ -1463,6 +1463,12 @@ Alternatively, one might argue that sequence locking constitutes a
 restricted form of STM that is heavily used in practice, as discussed in
 \cref{sec:future:Case Study: Sequence Locking}.
 
-Whether or not sequence locking is considered to be the standard bearer
-for STM in actual practice, some commercially available hardware supports
-restricted variants of HTM, which are addressed in the following section.
+Whether or not sequence locking is considered to be the standard
+bearer for STM in actual practice, some commercially available hardware
+supports restricted variants of HTM\@.
+As of 2026, Intel appears to be the only vendor planning long-term
+support of HTM, and even then only for server-class CPUs.\footnote{
+	AMD and ARM never provided HTM support for mainstream production
+	CPUs, and IBM is removing hardware support in favor of emulation.}
+Nevertheless, it is worth looking at HTM, which is the subject of the
+following section.
